@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 20:34:56
+environment: production
+
+service:
+  name: hdkjnlty
+  port: 3837
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 37
+  quality: buggy
