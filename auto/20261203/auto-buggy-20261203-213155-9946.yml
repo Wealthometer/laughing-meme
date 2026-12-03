@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 21:31:55
+environment: staging
+
+service:
+  name: mtpfybek
+  port: 3829
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 39
+  quality: buggy
