@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T20:50:33",
+                     "branch":  "feature/fix-config-1906",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  2977,
+                 "type":  "user",
+                 "payload":  "aegmYbFcDETyMvzOBlNXoCxQIUKiqsHR",
+                 "priority":  5,
+                 "status":  "inactive"
+             }
+}
