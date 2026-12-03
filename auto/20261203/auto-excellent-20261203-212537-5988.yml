@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:25:37
+environment: development
+
+service:
+  name: efkzyrci
+  port: 3629
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 50
+  quality: excellent
