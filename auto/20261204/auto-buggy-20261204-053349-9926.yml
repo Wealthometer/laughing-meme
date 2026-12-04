@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 05:33:49
+environment: staging
+
+service:
+  name: ctjhnrmy
+  port: 3304
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 19
+  quality: buggy
