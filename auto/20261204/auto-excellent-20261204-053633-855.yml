@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:36:33
+environment: production
+
+service:
+  name: bqormuei
+  port: 3023
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 35
+  quality: excellent
