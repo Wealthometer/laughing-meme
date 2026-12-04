@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T04:46:24",
+                     "branch":  "hotfix/add-handler-3856",
+                     "quality":  "excellent"
+                 },
+    "data":  {
+                 "id":  2907,
+                 "type":  "user",
+                 "payload":  "lIeFMCLrBxoKEJzVkmdTaOyAUXGNQWuH",
+                 "priority":  1,
+                 "status":  "inactive"
+             }
+}
