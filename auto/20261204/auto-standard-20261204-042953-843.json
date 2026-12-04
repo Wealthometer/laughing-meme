@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T04:29:53",
+                     "branch":  "refactor/fix-handler-5444",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  6914,
+                 "type":  "event",
+                 "payload":  "SHwdYbMEZuWxBXqiAjeLNfJyKnaRmUOD",
+                 "priority":  5,
+                 "status":  "active"
+             }
+}
