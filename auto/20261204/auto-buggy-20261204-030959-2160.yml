@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:09:59
+environment: development
+
+service:
+  name: bztlsgun
+  port: 3205
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 53
+  quality: buggy
